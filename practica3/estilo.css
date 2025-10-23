@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 2em;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+form {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    color: #555;
+    font-size: 0.95em;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+#nombre {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    margin-bottom: 12px;
+}
+
+#nombre:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+#btnBuscar {
+    width: 100%;
+    padding: 10px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+#btnBuscar:hover {
+    background: #357abd;
+}
+
+#btnBuscar:active {
+    background: #2a5f8f;
+}
+
+h3 {
+    color: #2c3e50;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e0e0e0;
+    font-weight: 600;
+}
+
+form > p {
+    color: #666;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+#id {
+    background: #f9f9f9;
+    padding: 8px 12px;
+    border-radius: 4px;
+    color: #333;
+    font-size: 1.1em;
+    border-left: 3px solid #4a90e2;
+    display: inline-block;
+}
+
+#imagen {
+    display: block;
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+    margin: 10px 0;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+#sonido {
+    width: 100%;
+    margin: 10px 0;
+    height: 40px;
+}
+
+#olHabilidades {
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 15px 15px 15px 35px;
+    margin-top: 10px;
+}
+
+#olHabilidades li {
+    color: #444;
+    padding: 6px 10px;
+    margin: 6px 0;
+    background: white;
+    border-radius: 3px;
+    border-left: 3px solid #4a90e2;
+    font-size: 0.95em;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 1.6em;
+    }
+    
+    form {
+        padding: 20px;
+    }
+}
