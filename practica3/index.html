@@ -3,9 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Buscar Pokémon</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-    
+    <h1>Pokemon</h1>
+    <form action="">
+        <label for="nombre">Nombre de Pokémon a buscar:</label>
+        <input type="text" name="nombre" id="nombre">
+        <button id="btnBuscar">Buscar</button>
+        <h3>Información Pokémon</h3>
+        <p>Clave del pokémon:</p>
+        <p id="id"></p>
+        <p>Imagen:</p>
+        <img src="" alt="" id="imagen">
+        <p>Sonido:</p>
+        <audio id="sonido" src="" controls></audio>
+        <p>Habilidades</p>
+        <ol id="olHabilidades"></ol>
+
+    </form>
+    <script src="main.js"></script>
 </body>
 </html>
